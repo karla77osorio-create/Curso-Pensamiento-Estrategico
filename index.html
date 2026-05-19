@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Aprendizaje: Pensamiento Estratégico y Creación de Empresa</title>
+    <!-- Tailwind CSS para un diseño moderno y responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons para componentes visuales -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Estilos personalizados para transiciones de Single Page App */
+        .section-fade {
+            transition: opacity 0.3s ease-in-out;
+        }
+        .hidden {
+            display: none;
+        }
+        /* Enfoque en accesibilidad: indicadores de foco claros */
+        :focus {
+            outline: 3px solid #3b82f6;
+            outline-offset: 2px;
+        }
+        /* Animación de la insignia */
+        @keyframes celebrate {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .badge-animation {
+            animation: celebrate 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans leading-normal">
+
+    <!-- Header / Barra de Progreso Global -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-4xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-2">
+                <h1 class="text-xl font-bold text-orange-600">SENA: Pensamiento Estratégico</h1>
+                <span id="progress-text" class="text-sm font-medium text-gray-600" aria-live="polite">Progreso: 0%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                <div id="progress-bar" class="bg-orange-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8">
+
+        <!-- MICRO 1: EL RETO -->
+        <section id="micro-1" class="section-fade">
+            <div class="bg-white p-6 rounded-xl shadow-lg border-l-8 border-orange-500">
+                <div class="flex items-center space-x-3 mb-4">
+                    <i data-lucide="zap" class="text-orange-500"></i>
+                    <h2 class="text-2xl font-bold uppercase tracking-wider">Micro 1: El Reto del Emprendedor</h2>
+                </div>
+                
+                <p class="text-lg text-gray-700 mb-6 italic">
+                    "¿Sabías que el 80% de las nuevas empresas fracasan en los primeros 2 años por falta de una estrategia clara, no por falta de dinero?"
+                </p>
+
+                <!-- RECURSO VISUAL: Pensamiento Estratégico -->
+                <div class="mb-8 rounded-xl border border-gray-200 overflow-hidden bg-gray-50 shadow-sm">
+                    <div class="p-3 bg-orange-100 border-b border-orange-200 flex items-center">
+                        <i data-lucide="image" class="w-4 h-4 mr-2 text-orange-600"></i>
+                        <span class="text-xs font-bold text-orange-800 uppercase tracking-wider">Recurso Visual: Pensamiento Estratégico.png</span>
+                    </div>
+                    <div class="p-6 flex justify-center bg-white">
+                        <img 
+                            src="Imagenes/Pensamiento Estrategico.png" 
+                            alt="Imagen de Pensamiento Estratégico" 
+                            class="max-w-full h-auto rounded shadow-md border border-gray-100"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                        >
+                        <!-- Fallback visual si la imagen local no carga -->
+                        <div class="hidden py-12 text-gray-400 text-center w-full bg-gray-50 border-2 border-dashed border-gray-200 rounded-lg">
+                            <i data-lucide="image-off" class="mx-auto mb-2 w-12 h-12"></i>
+                            <p class="text-sm font-medium">Archivo no detectado en: <br><code class="bg-gray-200 px-1 rounded">Imagenes\Pensamiento Estrategico.png</code></p>
+                        </div>
+                    </div>
+                    <div class="px-4 pb-4 text-center bg-white">
+                        <p class="text-sm text-gray-600 italic">Visualiza la estructura del pensamiento empresarial antes de abordar el desafío práctico.</p>
+                    </div>
+                </div>
+
+                <!-- Desafío del Día (Caso de Mariana) -->
+                <div class="bg-orange-50 p-6 rounded-lg border border-orange-200 mb-6" role="alert">
+                    <div class="flex items-start">
+                        <i data-lucide="target" class="w-8 h-8 text-orange-600 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-lg font-bold text-orange-800 uppercase">Desafío del Día: El Dilema de 'Ecobici'</h3>
+                            <p class="text-orange-900 mt-2">
+                                Mariana tiene una idea: vender bicicletas de bambú. Sabe hacerlas, pero no sabe si enfocarse en deportistas de alto rendimiento o en trabajadores urbanos. Sin una <strong>estrategia</strong>, su presupuesto se está agotando en publicidad sin dirección. 
+                            </p>
+                            <p class="mt-4 font-semibold text-gray-800">¿Cómo ayudarías a Mariana a tomar una decisión basada en el pensamiento estratégico que acabas de observar?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-end">
+                    <button onclick="navigateTo('micro-2', 25)" class="bg-orange-600 hover:bg-orange-700 text-white font-bold py-3 px-8 rounded-lg flex items-center transition shadow-md active:scale-95">
+                        Aceptar el Reto <i data-lucide="arrow-right" class="ml-2"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MICRO 2: EL CONTENIDO -->
+        <section id="micro-2" class="section-fade hidden">
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-3 mb-6">
+                    <i data-lucide="book-open" class="text-blue-500"></i>
+                    <h2 class="text-2xl font-bold uppercase">Micro 2: Bases del Pensamiento Estratégico</h2>
+                </div>
+
+                <!-- Objetivos -->
+                <div class="mb-6 p-4 bg-blue-50 rounded-lg">
+                    <h3 class="font-bold text-blue-800 mb-2">Competencia a lograr:</h3>
+                    <ul class="list-disc list-inside text-blue-900">
+                        <li>Identificar los pilares del pensamiento estratégico empresarial.</li>
+                        <li>Diferenciar entre idea de negocio y oportunidad estratégica.</li>
+                    </ul>
+                </div>
+
+                <!-- Recurso Audiovisual -->
+                <div class="mb-8 overflow-hidden rounded-xl border border-gray-200 bg-black shadow-inner">
+                    <div class="p-3 bg-gray-100 border-b border-gray-200 flex items-center">
+                        <i data-lucide="video" class="w-4 h-4 mr-2 text-blue-600"></i>
+                        <span class="text-sm font-bold text-gray-700 uppercase tracking-tight">Recurso de Apoyo: Fundamentos Estratégicos</span>
+                    </div>
+                    <video 
+                        class="w-full aspect-video" 
+                        controls 
+                        aria-label="Video sobre Pensamiento estratégico y creación de empresa"
+                    >
+                        <source src="videos/Pensamiento estratégico y creación de empresa.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+                </div>
+
+                <!-- Contenido Interactivo (Segmentación Teórica para evitar sobrecarga cognitiva) -->
+                <div class="mb-8">
+                    <div class="flex border-b border-gray-200" role="tablist">
+                        <button onclick="showTab('tab-teoria')" class="px-6 py-2 border-b-2 border-blue-600 text-blue-600 font-bold" id="btn-tab-teoria" role="tab">La Estrategia</button>
+                        <button onclick="showTab('tab-herramientas')" class="px-6 py-2 text-gray-500 hover:text-blue-600 transition" id="btn-tab-herramientas" role="tab">Herramientas</button>
+                    </div>
+
+                    <div id="tab-teoria" class="py-4 space-y-4" role="tabpanel">
+                        <p class="text-gray-700 leading-relaxed">
+                            El pensamiento estratégico no es solo planear; es la capacidad de observar el entorno, anticipar cambios y elegir un camino único (ventaja competitiva).
+                        </p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 border rounded-lg bg-gray-50">
+                                <h4 class="font-bold text-orange-600">Análisis</h4>
+                                <p class="text-sm text-gray-600">Entender el "dónde estamos" (FODA) y evaluar constantemente las condiciones del mercado.</p>
+                            </div>
+                            <div class="p-4 border rounded-lg bg-gray-50">
+                                <h4 class="font-bold text-orange-600">Diferenciación</h4>
+                                <p class="text-sm text-gray-600">¿Por qué el cliente me elegirá a mí? Crear una propuesta de valor única difícil de replicar.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="tab-herramientas" class="py-4 space-y-4 hidden" role="tabpanel">
+                        <h4 class="font-bold text-gray-800">Modelos Clave de Implementación:</h4>
+                        <div class="space-y-2">
+                            <details class="group border rounded-lg p-3 bg-white shadow-sm">
+                                <summary class="cursor-pointer font-medium text-blue-700 select-none">Modelo Canvas</summary>
+                                <p class="mt-2 text-sm text-gray-600">Es el esquema visual de 9 bloques que sirve para entender cómo tu organización genera, entrega y captura valor.</p>
+                            </details>
+                            <details class="group border rounded-lg p-3 bg-white shadow-sm">
+                                <summary class="cursor-pointer font-medium text-blue-700 select-none">Propuesta de Valor</summary>
+                                <p class="mt-2 text-sm text-gray-600">El núcleo de la estrategia: define explícitamente el beneficio real que le solucionas a tu segmento de clientes.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EVALUACIÓN FORMATIVA (Micro 2 - Totalmente accesible y con respuestas sin negrita) -->
+                <div class="mb-8 p-6 bg-slate-50 rounded-xl border border-slate-200">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-lucide="clipboard-check" class="text-blue-600"></i>
+                        <h3 class="text-lg font-bold text-slate-800">Evaluación Formativa: Micro 2</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-6">Comprueba tu comprensión de los conceptos clave abordados en este bloque técnico antes de pasar a la práctica.</p>
+
+                    <!-- Lector de pantalla - Área ARIA LIVE para avisar estados sin alterar foco (Doble accesibilidad) -->
+                    <div id="formative-sr-feedback" class="sr-only" aria-live="polite"></div>
+
+                    <!-- Mensaje de aviso de validación rápida en pantalla (no intrusivo) -->
+                    <div id="formative-alert-box" class="hidden mb-4 p-3 rounded-lg text-sm font-semibold"></div>
+
+                    <div id="formative-quiz" class="space-y-6">
+                        <!-- Pregunta Formativa 1 -->
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100">
+                            <p class="font-semibold text-sm text-slate-700 mb-3">1. ¿Cuál de las siguientes opciones define mejor la esencia del Pensamiento Estratégico?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start p-2 rounded hover:bg-slate-50 cursor-pointer text-sm">
+                                    <input type="radio" name="formative-q1" value="A" class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <span class="text-slate-600">Seguir estrictamente el plan original del negocio sin importar los cambios del mercado.</span>
+                                </label>
+                                <label class="flex items-start p-2 rounded hover:bg-slate-50 cursor-pointer text-sm">
+                                    <input type="radio" name="formative-q1" value="B" class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <span class="text-slate-600">Anticipar los cambios del entorno y construir una propuesta de valor altamente diferenciada.</span>
+                                </label>
+                                <label class="flex items-start p-2 rounded hover:bg-slate-50 cursor-pointer text-sm">
+                                    <input type="radio" name="formative-q1" value="C" class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <span class="text-slate-600">Priorizar únicamente la reducción masiva de costos sin considerar el valor al cliente.</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Pregunta Formativa 2 -->
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100">
+                            <p class="font-semibold text-sm text-slate-700 mb-3">2. ¿Qué herramienta de análisis permite visualizar de manera integrada la creación y captura de valor en una empresa?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start p-2 rounded hover:bg-slate-50 cursor-pointer text-sm">
+                                    <input type="radio" name="formative-q2" value="A" class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <span class="text-slate-600">El Organigrama Organizacional Jerárquico.</span>
+                                </label>
+                                <label class="flex items-start p-2 rounded hover:bg-slate-50 cursor-pointer text-sm">
+                                    <input type="radio" name="formative-q2" value="B" class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <span class="text-slate-600">La Matriz de Perfil Competitivo Simple.</span>
+                                </label>
+                                <label class="flex items-start p-2 rounded hover:bg-slate-50 cursor-pointer text-sm">
+                                    <input type="radio" name="formative-q2" value="C" class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <span class="text-slate-600">El Modelo Canvas de Negocios.</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Botón de envío formativo -->
+                        <button onclick="evaluateFormativeMicro2()" class="w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-2 px-4 rounded-lg transition-colors flex items-center justify-center space-x-2">
+                            <span>Enviar Respuestas de Evaluación Formativa</span>
+                        </button>
+                    </div>
+
+                    <!-- Retroalimentación Diferida (Aparecerá dinámicamente aquí al enviar) -->
+                    <div id="deferred-feedback-box" class="hidden mt-6 p-5 bg-white rounded-lg border-2 border-slate-200">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <i data-lucide="notebook" class="text-orange-500"></i>
+                            <h4 class="font-bold text-slate-800">Retroalimentación Diferida: Reporte de Refuerzo</h4>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-4">A continuación, te presentamos el análisis pedagógico de tus respuestas y las áreas clave que debes consolidar:</p>
+                        <div id="deferred-feedback-list" class="space-y-3 text-sm"></div>
+                    </div>
+                </div>
+
+                <!-- Navegación -->
+                <div class="flex justify-between">
+                    <button onclick="navigateTo('micro-1', 0)" class="text-gray-500 font-bold py-3 px-8 rounded-lg flex items-center">
+                        <i data-lucide="arrow-left" class="mr-2"></i> Anterior
+                    </button>
+                    <!-- Bloqueado por defecto hasta realizar la evaluación formativa del Micro 2 -->
+                    <button id="btn-to-micro3" disabled onclick="navigateTo('micro-3', 50)" class="opacity-50 cursor-not-allowed bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg flex items-center transition shadow-md">
+                        Ir a la Práctica <i data-lucide="arrow-right" class="ml-2"></i>
+                    </button>
+                </div>
+                <div id="navigation-lock-alert" class="text-xs text-center text-slate-500 mt-2">
+                    *Debes completar la evaluación formativa de este bloque para habilitar el paso al Micro 3.
+                </div>
+            </div>
+        </section>
+
+        <!-- MICRO 3: LA APLICACIÓN -->
+        <section id="micro-3" class="section-fade hidden">
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-green-500">
+                <div class="flex items-center space-x-3 mb-6">
+                    <i data-lucide="edit-3" class="text-green-500"></i>
+                    <h2 class="text-2xl font-bold uppercase">Micro 3: ¡Manos a la Obra!</h2>
+                </div>
+
+                <p class="mb-6 font-medium text-gray-800 italic">"Basándote en el mapa estratégico que viste en el Micro 1, ayuda a Mariana a configurar su modelo de negocio."</p>
+
+                <div id="action-guide" class="space-y-6">
+                    <div class="p-4 bg-green-50 rounded-lg border border-green-100">
+                        <label for="step-1" class="block font-bold text-green-800 mb-2">1. Segmento: ¿A quién serviremos?</label>
+                        <select id="step-1" class="w-full p-3 border border-green-200 rounded bg-white focus:ring-2 focus:ring-green-400 outline-none">
+                            <option value="">Selecciona una opción...</option>
+                            <option value="error">A todo el mundo (Mercado masivo indiferenciado)</option>
+                            <option value="success">Trabajadores urbanos que buscan estatus y movilidad ecológica</option>
+                        </select>
+                    </div>
+
+                    <div class="p-4 bg-green-50 rounded-lg border border-green-100">
+                        <label for="step-2" class="block font-bold text-green-800 mb-2">2. Diferenciación: ¿Qué nos hace únicos?</label>
+                        <select id="step-2" class="w-full p-3 border border-green-200 rounded bg-white focus:ring-2 focus:ring-green-400 outline-none">
+                            <option value="">Selecciona una opción...</option>
+                            <option value="success">Material sostenible (bambú) y diseño artesanal exclusivo</option>
+                            <option value="error">El precio más bajo, compitiendo con bicicletas de acero industriales</option>
+                        </select>
+                    </div>
+
+                    <button onclick="validateApplication()" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg shadow-md transition-all active:scale-95">
+                        Validar Estrategia
+                    </button>
+                    
+                    <div id="app-feedback" class="hidden p-4 rounded-lg text-center font-bold"></div>
+                </div>
+
+                <div class="flex justify-between mt-8">
+                    <button onclick="navigateTo('micro-2', 25)" class="text-gray-500 font-bold py-3 px-8 rounded-lg flex items-center">
+                        <i data-lucide="arrow-left" class="mr-2"></i> Anterior
+                    </button>
+                    <button id="btn-to-eval" onclick="navigateTo('micro-4', 75)" class="hidden bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg flex items-center transition shadow-md active:scale-95">
+                        Finalizar Evaluación <i data-lucide="arrow-right" class="ml-2"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MICRO 4: EVALUACIÓN Y GAMIFICACIÓN -->
+        <section id="micro-4" class="section-fade hidden">
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-purple-500">
+                <div class="flex items-center space-x-3 mb-6">
+                    <i data-lucide="award" class="text-purple-500"></i>
+                    <h2 class="text-2xl font-bold uppercase">Micro 4: Comprueba tu Maestría</h2>
+                </div>
+
+                <div id="quiz-container" class="space-y-6">
+                    <div id="question-box">
+                        <p id="question-text" class="text-lg font-semibold mb-4 text-gray-800"></p>
+                        <div id="options-box" class="grid gap-3"></div>
+                    </div>
+                </div>
+
+                <!-- Modal de Insignia -->
+                <div id="badge-modal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center hidden z-[100]">
+                    <div class="bg-white p-8 rounded-3xl text-center max-w-sm mx-4 badge-animation shadow-2xl border-4 border-purple-100">
+                        <div class="w-32 h-32 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-orange-500 shadow-lg">
+                            <i data-lucide="shield-check" class="w-16 h-16 text-orange-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">¡Estratega Maestro!</h3>
+                        <p class="text-gray-600 mb-6">Has demostrado pensamiento estratégico de nivel superior. Mariana ya tiene su empresa en marcha gracias a ti.</p>
+                        <div class="bg-gray-100 p-3 rounded-lg mb-6">
+                            <p class="text-xs font-mono text-gray-500 uppercase tracking-tighter">Certificado Digital</p>
+                            <p class="text-sm font-bold text-orange-600">#PENSAMIENTO-ESTRATEGICO-SENA</p>
+                        </div>
+                        <button onclick="location.reload()" class="bg-orange-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-orange-700 w-full transition shadow-lg active:scale-95">
+                            Reiniciar Guía
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-4xl mx-auto px-4 py-8 text-center text-gray-400 text-xs">
+        <p>Servicio Nacional de Aprendizaje SENA - 2026</p>
+        <p class="mt-1">Accesibilidad WCAG 2.1 - Diseño Instruccional Avanzado</p>
+    </footer>
+
+    <script>
+        // --- VARIABLES DE ESTADO ---
+        let userPoints = 0;
+        let currentProgress = 0;
+        let currentQuestionIndex = 0;
+        let formativeEvaluated = false;
+
+        const quizData = [
+            {
+                q: "¿Cuál es el primer paso del pensamiento estratégico?",
+                options: [
+                    { text: "Lanzar publicidad masiva de inmediato", correct: false, feedback: "Incorrecto. Primero debemos analizar antes de gastar." },
+                    { text: "Analizar el entorno y las capacidades internas", correct: true, feedback: "¡Excelente! El diagnóstico es el punto de partida." },
+                    { text: "Buscar el préstamo bancario más alto", correct: false, feedback: "El dinero sin estrategia es un riesgo innecesario." }
+                ]
+            },
+            {
+                q: "Una ventaja competitiva sostenible debe ser:",
+                options: [
+                    { text: "Temporal y fácil de copiar por otros", correct: false, feedback: "Si es fácil de copiar, no durará en el mercado." },
+                    { text: "Única, valiosa y difícil de imitar", correct: true, feedback: "¡Exacto! Esa es la clave del éxito a largo plazo." },
+                    { text: "Basada solo en tener el local más bonito", correct: false, feedback: "La estética ayuda, pero la estrategia va más profundo." }
+                ]
+            }
+        ];
+
+        // --- NAVEGACIÓN ---
+        function navigateTo(sectionId, progress) {
+            const videos = document.querySelectorAll('video');
+            videos.forEach(v => v.pause());
+
+            document.querySelectorAll('section').forEach(s => s.classList.add('hidden'));
+            document.getElementById(sectionId).classList.remove('hidden');
+            
+            updateProgress(progress);
+            lucide.createIcons();
+            window.scrollTo(0, 0);
+        }
+
+        function updateProgress(value) {
+            currentProgress = value;
+            document.getElementById('progress-bar').style.width = value + '%';
+            document.getElementById('progress-text').innerText = `Progreso: ${value}%`;
+        }
+
+        // --- TABS (Micro 2) ---
+        function showTab(tabId) {
+            document.getElementById('tab-teoria').classList.add('hidden');
+            document.getElementById('tab-herramientas').classList.add('hidden');
+            document.getElementById(tabId).classList.remove('hidden');
+            
+            document.getElementById('btn-tab-teoria').className = "px-6 py-2 transition " + (tabId === 'tab-teoria' ? "border-b-2 border-blue-600 text-blue-600 font-bold" : "text-gray-500 hover:text-blue-400");
+            document.getElementById('btn-tab-herramientas').className = "px-6 py-2 transition " + (tabId === 'tab-herramientas' ? "border-b-2 border-blue-600 text-blue-600 font-bold" : "text-gray-500 hover:text-blue-400");
+        }
+
+        // --- EVALUACIÓN FORMATIVA (MICRO 2) ---
+        function evaluateFormativeMicro2() {
+            const q1Selected = document.querySelector('input[name="formative-q1"]:checked');
+            const q2Selected = document.querySelector('input[name="formative-q2"]:checked');
+            
+            const srFeedback = document.getElementById('formative-sr-feedback');
+            const alertBox = document.getElementById('formative-alert-box');
+            const feedbackBox = document.getElementById('deferred-feedback-box');
+            const feedbackList = document.getElementById('deferred-feedback-list');
+
+            // Validar que se hayan respondido ambas preguntas sin usar alert() del navegador
+            if (!q1Selected || !q2Selected) {
+                srFeedback.innerText = "Por favor, responde todas las preguntas del cuestionario formativo antes de enviar.";
+                
+                alertBox.className = "p-3 rounded-lg text-sm font-semibold bg-red-100 text-red-800 mb-4 block";
+                alertBox.innerText = "Error: Por favor, responde ambas preguntas antes de realizar el envío.";
+                alertBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                return;
+            }
+
+            // Avisar silenciosamente al lector de pantalla mediante ARIA-LIVE (sin alterar el foco de la pantalla)
+            srFeedback.innerText = "Respuestas enviadas correctamente. Procesando reporte de retroalimentación diferida.";
+
+            let q1Correct = (q1Selected.value === 'B');
+            let q2Correct = (q2Selected.value === 'C');
+
+            // Mostrar banner de confirmación de envío no intrusivo
+            alertBox.className = "p-3 rounded-lg text-sm font-semibold bg-green-100 text-green-800 mb-4 block animate-pulse";
+            alertBox.innerText = "✓ Respuestas enviadas correctamente. Revisa el reporte de refuerzo generado abajo.";
+
+            // Construir la retroalimentación diferida (Reporte pedagógico acumulado con respuestas sin negrita)
+            let htmlFeedback = "";
+
+            if (q1Correct) {
+                htmlFeedback += `
+                    <div class="p-3 bg-green-50 border-l-4 border-green-500 rounded text-green-900">
+                        <strong class="block">✓ Pregunta 1 (Pensamiento Estratégico): Correcto</strong>
+                        Has comprendido que el pensamiento estratégico requiere resiliencia, anticipación y diseño de una ventaja competitiva sostenible que responda al entorno.
+                    </div>
+                `;
+            } else {
+                htmlFeedback += `
+                    <div class="p-3 bg-red-50 border-l-4 border-red-500 rounded text-red-900">
+                        <strong class="block">✗ Pregunta 1 (Pensamiento Estratégico): Requiere Refuerzo</strong>
+                        Recuerda que enfocarse ciegamente en un plan estático o competir únicamente bajando precios sin un factor diferencial suele debilitar la viabilidad de la empresa a largo plazo. Te sugerimos revisar la pestaña de la teoría "La Estrategia".
+                    </div>
+                `;
+            }
+
+            if (q2Correct) {
+                htmlFeedback += `
+                    <div class="p-3 bg-green-50 border-l-4 border-green-500 rounded text-green-900">
+                        <strong class="block">✓ Pregunta 2 (Modelo Canvas): Correcto</strong>
+                        Excelente. El Modelo Canvas es el mapa visual de referencia por excelencia para integrar de manera ágil los pilares de la organización.
+                    </div>
+                `;
+            } else {
+                htmlFeedback += `
+                    <div class="p-3 bg-red-50 border-l-4 border-red-500 rounded text-red-900">
+                        <strong class="block">✗ Pregunta 2 (Modelo Canvas): Requiere Refuerzo</strong>
+                        La herramienta que integra el lienzo dinámico de 9 módulos para capturar valor se conoce como Modelo Canvas. Te invitamos a leer de nuevo la pestaña de "Herramientas" antes del caso aplicativo de Mariana.
+                    </div>
+                `;
+            }
+
+            feedbackList.innerHTML = htmlFeedback;
+            feedbackBox.classList.remove('hidden');
+
+            // Desbloquear navegación al Micro 3
+            formativeEvaluated = true;
+            const btnMicro3 = document.getElementById('btn-to-micro3');
+            btnMicro3.removeAttribute('disabled');
+            btnMicro3.classList.remove('opacity-50', 'cursor-not-allowed');
+            document.getElementById('navigation-lock-alert').innerText = "✓ Evaluación formativa completada con éxito. ¡Ya puedes avanzar al caso práctico!";
+            document.getElementById('navigation-lock-alert').className = "text-xs text-center text-green-600 font-bold mt-2";
+
+            lucide.createIcons();
+            
+            // Actualizar lector de pantallas una vez renderizado el reporte
+            setTimeout(() => {
+                srFeedback.innerText = "Evaluación formativa completada. Reporte de retroalimentación diferida disponible en pantalla. El paso al Micro 3 ha sido desbloqueado.";
+            }, 600);
+        }
+
+        // --- APLICACIÓN (Micro 3) ---
+        function validateApplication() {
+            const s1 = document.getElementById('step-1').value;
+            const s2 = document.getElementById('step-2').value;
+            const feedbackDiv = document.getElementById('app-feedback');
+
+            if (s1 === 'success' && s2 === 'success') {
+                feedbackDiv.className = "p-4 rounded-lg text-center font-bold bg-green-100 text-green-800 mb-4 block border border-green-200 animate-bounce shadow-sm";
+                feedbackDiv.innerText = "¡Estrategia Validada! Mariana ahora tiene un rumbo claro. Procede a la evaluación.";
+                document.getElementById('btn-to-eval').classList.remove('hidden');
+                updateProgress(65);
+            } else if (s1 === '' || s2 === '') {
+                feedbackDiv.className = "p-4 rounded-lg text-center font-bold bg-gray-100 text-gray-800 mb-4 block";
+                feedbackDiv.innerText = "Por favor, selecciona opciones en ambas dimensiones.";
+            } else {
+                feedbackDiv.className = "p-4 rounded-lg text-center font-bold bg-orange-100 text-orange-800 mb-4 block border border-orange-200 shadow-sm";
+                feedbackDiv.innerText = "La estrategia falla. Pista: Recuerda el esquema visual del Micro 1. Busca el nicho ecológico y exclusivo.";
+            }
+        }
+
+        // --- EVALUACIÓN (Micro 4) ---
+        function loadQuestion() {
+            const qData = quizData[currentQuestionIndex];
+            const qText = document.getElementById('question-text');
+            const oBox = document.getElementById('options-box');
+
+            qText.innerText = qData.q;
+            oBox.innerHTML = '';
+
+            qData.options.forEach((opt) => {
+                const btn = document.createElement('button');
+                btn.className = "p-4 text-left border-2 border-gray-200 rounded-xl hover:border-purple-500 hover:bg-purple-50 transition-all focus:ring-4 ring-purple-200 active:scale-95";
+                btn.innerText = opt.text;
+                btn.onclick = () => handleAnswer(opt);
+                oBox.appendChild(btn);
+            });
+        }
+
+        function handleAnswer(option) {
+            const feedbackBox = document.createElement('div');
+            feedbackBox.className = `mt-4 p-4 rounded-lg font-bold text-center border-2 ${option.correct ? 'bg-green-50 border-green-200 text-green-800' : 'bg-red-50 border-red-200 text-red-800'}`;
+            feedbackBox.innerText = option.feedback;
+            
+            const existingFeedback = document.querySelector('#quiz-container .feedback-msg');
+            if (existingFeedback) existingFeedback.remove();
+            
+            feedbackBox.classList.add('feedback-msg');
+            document.getElementById('quiz-container').appendChild(feedbackBox);
+
+            if (option.correct) {
+                userPoints++;
+                setTimeout(() => {
+                    currentQuestionIndex++;
+                    if (currentQuestionIndex < quizData.length) {
+                        loadQuestion();
+                        feedbackBox.remove();
+                    } else {
+                        finishQuiz();
+                    }
+                }, 2000);
+            }
+        }
+
+        function finishQuiz() {
+            updateProgress(100);
+            document.getElementById('badge-modal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        window.onload = () => {
+            lucide.createIcons();
+            loadQuestion();
+        };
+
+    </script>
+</body>
+</html>
